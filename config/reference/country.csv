@@ -1,0 +1,251 @@
+country_code,country_name,is_ireland,is_eu,is_eea,is_uk
+AD,Andorra,0,0,0,0
+AE,United Arab Emirates,0,0,0,0
+AF,Afghanistan,0,0,0,0
+AG,Antigua and Barbuda,0,0,0,0
+AI,Anguilla,0,0,0,0
+AL,Albania,0,0,0,0
+AM,Armenia,0,0,0,0
+AO,Angola,0,0,0,0
+AQ,Antarctica,0,0,0,0
+AR,Argentina,0,0,0,0
+AS,American Samoa,0,0,0,0
+AT,Austria,0,1,1,0
+AU,Australia,0,0,0,0
+AW,Aruba,0,0,0,0
+AX,Åland Islands,0,0,0,0
+AZ,Azerbaijan,0,0,0,0
+BA,Bosnia and Herzegovina,0,0,0,0
+BB,Barbados,0,0,0,0
+BD,Bangladesh,0,0,0,0
+BE,Belgium,0,1,1,0
+BF,Burkina Faso,0,0,0,0
+BG,Bulgaria,0,1,1,0
+BH,Bahrain,0,0,0,0
+BI,Burundi,0,0,0,0
+BJ,Benin,0,0,0,0
+BL,Saint Barthélemy,0,0,0,0
+BM,Bermuda,0,0,0,0
+BN,Brunei Darussalam,0,0,0,0
+BO,Bolivia,0,0,0,0
+BQ,"Bonaire, Sint Eustatius and Saba",0,0,0,0
+BR,Brazil,0,0,0,0
+BS,Bahamas,0,0,0,0
+BT,Bhutan,0,0,0,0
+BV,Bouvet Island,0,0,0,0
+BW,Botswana,0,0,0,0
+BY,Belarus,0,0,0,0
+BZ,Belize,0,0,0,0
+CA,Canada,0,0,0,0
+CC,Cocos (Keeling) Islands,0,0,0,0
+CD,"Congo, The Democratic Republic of the",0,0,0,0
+CF,Central African Republic,0,0,0,0
+CG,Congo,0,0,0,0
+CH,Switzerland,0,0,0,0
+CI,Côte d'Ivoire,0,0,0,0
+CK,Cook Islands,0,0,0,0
+CL,Chile,0,0,0,0
+CM,Cameroon,0,0,0,0
+CN,China,0,0,0,0
+CO,Colombia,0,0,0,0
+CR,Costa Rica,0,0,0,0
+CU,Cuba,0,0,0,0
+CV,Cabo Verde,0,0,0,0
+CW,Curaçao,0,0,0,0
+CX,Christmas Island,0,0,0,0
+CY,Cyprus,0,1,1,0
+CZ,Czechia,0,1,1,0
+DE,Germany,0,1,1,0
+DJ,Djibouti,0,0,0,0
+DK,Denmark,0,1,1,0
+DM,Dominica,0,0,0,0
+DO,Dominican Republic,0,0,0,0
+DZ,Algeria,0,0,0,0
+EC,Ecuador,0,0,0,0
+EE,Estonia,0,1,1,0
+EG,Egypt,0,0,0,0
+EH,Western Sahara,0,0,0,0
+ER,Eritrea,0,0,0,0
+ES,Spain,0,1,1,0
+ET,Ethiopia,0,0,0,0
+FI,Finland,0,1,1,0
+FJ,Fiji,0,0,0,0
+FK,Falkland Islands (Malvinas),0,0,0,0
+FM,"Micronesia, Federated States of",0,0,0,0
+FO,Faroe Islands,0,0,0,0
+FR,France,0,1,1,0
+GA,Gabon,0,0,0,0
+GB,United Kingdom,0,0,0,1
+GD,Grenada,0,0,0,0
+GE,Georgia,0,0,0,0
+GF,French Guiana,0,0,0,0
+GG,Guernsey,0,0,0,0
+GH,Ghana,0,0,0,0
+GI,Gibraltar,0,0,0,0
+GL,Greenland,0,0,0,0
+GM,Gambia,0,0,0,0
+GN,Guinea,0,0,0,0
+GP,Guadeloupe,0,0,0,0
+GQ,Equatorial Guinea,0,0,0,0
+GR,Greece,0,1,1,0
+GS,South Georgia and the South Sandwich Islands,0,0,0,0
+GT,Guatemala,0,0,0,0
+GU,Guam,0,0,0,0
+GW,Guinea-Bissau,0,0,0,0
+GY,Guyana,0,0,0,0
+HK,Hong Kong,0,0,0,0
+HM,Heard Island and McDonald Islands,0,0,0,0
+HN,Honduras,0,0,0,0
+HR,Croatia,0,1,1,0
+HT,Haiti,0,0,0,0
+HU,Hungary,0,1,1,0
+ID,Indonesia,0,0,0,0
+IE,Ireland,1,1,1,0
+IL,Israel,0,0,0,0
+IM,Isle of Man,0,0,0,0
+IN,India,0,0,0,0
+IO,British Indian Ocean Territory,0,0,0,0
+IQ,Iraq,0,0,0,0
+IR,Iran,0,0,0,0
+IS,Iceland,0,0,1,0
+IT,Italy,0,1,1,0
+JE,Jersey,0,0,0,0
+JM,Jamaica,0,0,0,0
+JO,Jordan,0,0,0,0
+JP,Japan,0,0,0,0
+KE,Kenya,0,0,0,0
+KG,Kyrgyzstan,0,0,0,0
+KH,Cambodia,0,0,0,0
+KI,Kiribati,0,0,0,0
+KM,Comoros,0,0,0,0
+KN,Saint Kitts and Nevis,0,0,0,0
+KP,North Korea,0,0,0,0
+KR,South Korea,0,0,0,0
+KW,Kuwait,0,0,0,0
+KY,Cayman Islands,0,0,0,0
+KZ,Kazakhstan,0,0,0,0
+LA,Laos,0,0,0,0
+LB,Lebanon,0,0,0,0
+LC,Saint Lucia,0,0,0,0
+LI,Liechtenstein,0,0,1,0
+LK,Sri Lanka,0,0,0,0
+LR,Liberia,0,0,0,0
+LS,Lesotho,0,0,0,0
+LT,Lithuania,0,1,1,0
+LU,Luxembourg,0,1,1,0
+LV,Latvia,0,1,1,0
+LY,Libya,0,0,0,0
+MA,Morocco,0,0,0,0
+MC,Monaco,0,0,0,0
+MD,Moldova,0,0,0,0
+ME,Montenegro,0,0,0,0
+MF,Saint Martin (French part),0,0,0,0
+MG,Madagascar,0,0,0,0
+MH,Marshall Islands,0,0,0,0
+MK,North Macedonia,0,0,0,0
+ML,Mali,0,0,0,0
+MM,Myanmar,0,0,0,0
+MN,Mongolia,0,0,0,0
+MO,Macao,0,0,0,0
+MP,Northern Mariana Islands,0,0,0,0
+MQ,Martinique,0,0,0,0
+MR,Mauritania,0,0,0,0
+MS,Montserrat,0,0,0,0
+MT,Malta,0,1,1,0
+MU,Mauritius,0,0,0,0
+MV,Maldives,0,0,0,0
+MW,Malawi,0,0,0,0
+MX,Mexico,0,0,0,0
+MY,Malaysia,0,0,0,0
+MZ,Mozambique,0,0,0,0
+NA,Namibia,0,0,0,0
+NC,New Caledonia,0,0,0,0
+NE,Niger,0,0,0,0
+NF,Norfolk Island,0,0,0,0
+NG,Nigeria,0,0,0,0
+NI,Nicaragua,0,0,0,0
+NL,Netherlands,0,1,1,0
+NO,Norway,0,0,1,0
+NP,Nepal,0,0,0,0
+NR,Nauru,0,0,0,0
+NU,Niue,0,0,0,0
+NZ,New Zealand,0,0,0,0
+OM,Oman,0,0,0,0
+PA,Panama,0,0,0,0
+PE,Peru,0,0,0,0
+PF,French Polynesia,0,0,0,0
+PG,Papua New Guinea,0,0,0,0
+PH,Philippines,0,0,0,0
+PK,Pakistan,0,0,0,0
+PL,Poland,0,1,1,0
+PM,Saint Pierre and Miquelon,0,0,0,0
+PN,Pitcairn,0,0,0,0
+PR,Puerto Rico,0,0,0,0
+PS,"Palestine, State of",0,0,0,0
+PT,Portugal,0,1,1,0
+PW,Palau,0,0,0,0
+PY,Paraguay,0,0,0,0
+QA,Qatar,0,0,0,0
+RE,Réunion,0,0,0,0
+RO,Romania,0,1,1,0
+RS,Serbia,0,0,0,0
+RU,Russian Federation,0,0,0,0
+RW,Rwanda,0,0,0,0
+SA,Saudi Arabia,0,0,0,0
+SB,Solomon Islands,0,0,0,0
+SC,Seychelles,0,0,0,0
+SD,Sudan,0,0,0,0
+SE,Sweden,0,1,1,0
+SG,Singapore,0,0,0,0
+SH,"Saint Helena, Ascension and Tristan da Cunha",0,0,0,0
+SI,Slovenia,0,1,1,0
+SJ,Svalbard and Jan Mayen,0,0,0,0
+SK,Slovakia,0,1,1,0
+SL,Sierra Leone,0,0,0,0
+SM,San Marino,0,0,0,0
+SN,Senegal,0,0,0,0
+SO,Somalia,0,0,0,0
+SR,Suriname,0,0,0,0
+SS,South Sudan,0,0,0,0
+ST,Sao Tome and Principe,0,0,0,0
+SV,El Salvador,0,0,0,0
+SX,Sint Maarten (Dutch part),0,0,0,0
+SY,Syria,0,0,0,0
+SZ,Eswatini,0,0,0,0
+TC,Turks and Caicos Islands,0,0,0,0
+TD,Chad,0,0,0,0
+TF,French Southern Territories,0,0,0,0
+TG,Togo,0,0,0,0
+TH,Thailand,0,0,0,0
+TJ,Tajikistan,0,0,0,0
+TK,Tokelau,0,0,0,0
+TL,Timor-Leste,0,0,0,0
+TM,Turkmenistan,0,0,0,0
+TN,Tunisia,0,0,0,0
+TO,Tonga,0,0,0,0
+TR,Türkiye,0,0,0,0
+TT,Trinidad and Tobago,0,0,0,0
+TV,Tuvalu,0,0,0,0
+TW,Taiwan,0,0,0,0
+TZ,Tanzania,0,0,0,0
+UA,Ukraine,0,0,0,0
+UG,Uganda,0,0,0,0
+UM,United States Minor Outlying Islands,0,0,0,0
+US,United States,0,0,0,0
+UY,Uruguay,0,0,0,0
+UZ,Uzbekistan,0,0,0,0
+VA,Holy See (Vatican City State),0,0,0,0
+VC,Saint Vincent and the Grenadines,0,0,0,0
+VE,Venezuela,0,0,0,0
+VG,"Virgin Islands, British",0,0,0,0
+VI,"Virgin Islands, U.S.",0,0,0,0
+VN,Vietnam,0,0,0,0
+VU,Vanuatu,0,0,0,0
+WF,Wallis and Futuna,0,0,0,0
+WS,Samoa,0,0,0,0
+XK,Kosovo,0,0,0,0
+YE,Yemen,0,0,0,0
+YT,Mayotte,0,0,0,0
+ZA,South Africa,0,0,0,0
+ZM,Zambia,0,0,0,0
+ZW,Zimbabwe,0,0,0,0

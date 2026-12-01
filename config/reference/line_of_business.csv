@@ -1,0 +1,27 @@
+lob_code,template_code,col_code,sii_lob_number,sii_lob_name,product_line,product_group,business_type,business_segment,is_total,display_order
+NL_MEDICAL,S.05.01.02.01,C0010,1,Medical expense insurance,Private health insurance,Accident & health,Non-life,Direct & proportional reinsurance,0,1
+NL_INCOME_PROT,S.05.01.02.01,C0020,2,Income protection insurance,Income protection & personal accident,Accident & health,Non-life,Direct & proportional reinsurance,0,2
+NL_WORKERS_COMP,S.05.01.02.01,C0030,3,Workers' compensation insurance,Workers' compensation,Accident & health,Non-life,Direct & proportional reinsurance,0,3
+NL_MOTOR_LIAB,S.05.01.02.01,C0040,4,Motor vehicle liability insurance,Motor - third-party liability,Motor,Non-life,Direct & proportional reinsurance,0,4
+NL_MOTOR_OTHER,S.05.01.02.01,C0050,5,Other motor insurance,Motor - own damage (comprehensive),Motor,Non-life,Direct & proportional reinsurance,0,5
+NL_MAT,S.05.01.02.01,C0060,6,"Marine, aviation and transport insurance","Marine, aviation & transport",Specialty,Non-life,Direct & proportional reinsurance,0,6
+NL_PROPERTY,S.05.01.02.01,C0070,7,Fire and other damage to property insurance,Property (home & commercial),Property,Non-life,Direct & proportional reinsurance,0,7
+NL_GEN_LIAB,S.05.01.02.01,C0080,8,General liability insurance,"Liability (public, employers', product, PI)",Liability,Non-life,Direct & proportional reinsurance,0,8
+NL_CREDIT_SURETY,S.05.01.02.01,C0090,9,Credit and suretyship insurance,Credit & surety,Financial lines,Non-life,Direct & proportional reinsurance,0,9
+NL_LEGAL,S.05.01.02.01,C0100,10,Legal expenses insurance,Legal expenses,Other non-life,Non-life,Direct & proportional reinsurance,0,10
+NL_ASSISTANCE,S.05.01.02.01,C0110,11,Assistance,Assistance (travel & breakdown),Other non-life,Non-life,Direct & proportional reinsurance,0,11
+NL_MISC_FIN_LOSS,S.05.01.02.01,C0120,12,Miscellaneous financial loss,"Miscellaneous financial loss (warranty, GAP, etc.)",Financial lines,Non-life,Direct & proportional reinsurance,0,12
+NP_HEALTH,S.05.01.02.01,C0130,25,Health (non-proportional reinsurance),Health excess-of-loss reinsurance,Non-proportional reinsurance accepted,Non-life,Non-proportional reinsurance,0,13
+NP_CASUALTY,S.05.01.02.01,C0140,26,Casualty (non-proportional reinsurance),Casualty excess-of-loss reinsurance,Non-proportional reinsurance accepted,Non-life,Non-proportional reinsurance,0,14
+NP_MAT,S.05.01.02.01,C0150,27,"Marine, aviation and transport (non-proportional reinsurance)",Marine & aviation excess-of-loss reinsurance,Non-proportional reinsurance accepted,Non-life,Non-proportional reinsurance,0,15
+NP_PROPERTY,S.05.01.02.01,C0160,28,Property (non-proportional reinsurance),Property & catastrophe excess-of-loss reinsurance,Non-proportional reinsurance accepted,Non-life,Non-proportional reinsurance,0,16
+NL_TOTAL,S.05.01.02.01,C0200,,Total non-life,Total non-life,Total,Non-life,Total,1,17
+L_HEALTH,S.05.01.02.02,C0210,29,Health insurance (similar to life),Long-term health & critical illness,Protection & health,Life,Life,0,18
+L_WITH_PROFITS,S.05.01.02.02,C0220,30,Insurance with profit participation,With-profits savings & pensions,Savings & pensions,Life,Life,0,19
+L_UNIT_LINKED,S.05.01.02.02,C0230,31,Index-linked and unit-linked insurance,Unit-linked & index-linked investments and pensions,Savings & pensions,Life,Life,0,20
+L_OTHER,S.05.01.02.02,C0240,32,Other life insurance,"Protection, term assurance & annuities",Protection & health,Life,Life,0,21
+L_ANNUITY_HEALTH,S.05.01.02.02,C0250,33,Annuities from non-life contracts (health),Annuities from non-life claims (health),Annuities from non-life claims,Life,Life,0,22
+L_ANNUITY_OTHER,S.05.01.02.02,C0260,34,Annuities from non-life contracts (other than health),Annuities from non-life claims (other),Annuities from non-life claims,Life,Life,0,23
+LR_HEALTH,S.05.01.02.02,C0270,35,Health reinsurance,Health reinsurance accepted,Life reinsurance accepted,Life,Life reinsurance,0,24
+LR_LIFE,S.05.01.02.02,C0280,36,Life reinsurance,Life reinsurance accepted,Life reinsurance accepted,Life,Life reinsurance,0,25
+L_TOTAL,S.05.01.02.02,C0300,,Total life,Total life,Total,Life,Total,1,26

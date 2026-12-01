@@ -1,0 +1,39 @@
+row_code,business_type,measure_code,measure_name,component_code,component_name,channel,is_gross_part,measure_order,component_order
+R0110,Non-life,PREM_WRITTEN,Premiums written,GROSS_DIRECT,Gross - direct business,Direct business,1,1,1
+R0120,Non-life,PREM_WRITTEN,Premiums written,GROSS_PROP_RE,Gross - proportional reinsurance accepted,Proportional reinsurance accepted,1,1,2
+R0130,Non-life,PREM_WRITTEN,Premiums written,GROSS_NONPROP_RE,Gross - non-proportional reinsurance accepted,Non-proportional reinsurance accepted,1,1,3
+R0140,Non-life,PREM_WRITTEN,Premiums written,RI_SHARE,Reinsurers' share (ceded),Ceded to reinsurers,0,1,5
+R0200,Non-life,PREM_WRITTEN,Premiums written,NET,Net of reinsurance,Net,0,1,6
+R0210,Non-life,PREM_EARNED,Premiums earned,GROSS_DIRECT,Gross - direct business,Direct business,1,2,1
+R0220,Non-life,PREM_EARNED,Premiums earned,GROSS_PROP_RE,Gross - proportional reinsurance accepted,Proportional reinsurance accepted,1,2,2
+R0230,Non-life,PREM_EARNED,Premiums earned,GROSS_NONPROP_RE,Gross - non-proportional reinsurance accepted,Non-proportional reinsurance accepted,1,2,3
+R0240,Non-life,PREM_EARNED,Premiums earned,RI_SHARE,Reinsurers' share (ceded),Ceded to reinsurers,0,2,5
+R0300,Non-life,PREM_EARNED,Premiums earned,NET,Net of reinsurance,Net,0,2,6
+R0310,Non-life,CLAIMS_INCURRED,Claims incurred,GROSS_DIRECT,Gross - direct business,Direct business,1,3,1
+R0320,Non-life,CLAIMS_INCURRED,Claims incurred,GROSS_PROP_RE,Gross - proportional reinsurance accepted,Proportional reinsurance accepted,1,3,2
+R0330,Non-life,CLAIMS_INCURRED,Claims incurred,GROSS_NONPROP_RE,Gross - non-proportional reinsurance accepted,Non-proportional reinsurance accepted,1,3,3
+R0340,Non-life,CLAIMS_INCURRED,Claims incurred,RI_SHARE,Reinsurers' share (ceded),Ceded to reinsurers,0,3,5
+R0400,Non-life,CLAIMS_INCURRED,Claims incurred,NET,Net of reinsurance,Net,0,3,6
+R0410,Non-life,CHG_OTHER_TP,Changes in other technical provisions,GROSS_DIRECT,Gross - direct business,Direct business,1,4,1
+R0420,Non-life,CHG_OTHER_TP,Changes in other technical provisions,GROSS_PROP_RE,Gross - proportional reinsurance accepted,Proportional reinsurance accepted,1,4,2
+R0430,Non-life,CHG_OTHER_TP,Changes in other technical provisions,GROSS_NONPROP_RE,Gross - non-proportional reinsurance accepted,Non-proportional reinsurance accepted,1,4,3
+R0440,Non-life,CHG_OTHER_TP,Changes in other technical provisions,RI_SHARE,Reinsurers' share (ceded),Ceded to reinsurers,0,4,5
+R0500,Non-life,CHG_OTHER_TP,Changes in other technical provisions,NET,Net of reinsurance,Net,0,4,6
+R0550,Non-life,EXPENSES,Expenses incurred,TOTAL,Total,Total,0,5,7
+R1200,Non-life,OTHER_EXPENSES,Other expenses,TOTAL,Total,Total,0,6,7
+R1300,Non-life,TOTAL_EXPENSES,Total expenses,TOTAL,Total,Total,0,7,7
+R1410,Life,PREM_WRITTEN,Premiums written,GROSS,Gross,All gross business,1,1,4
+R1420,Life,PREM_WRITTEN,Premiums written,RI_SHARE,Reinsurers' share (ceded),Ceded to reinsurers,0,1,5
+R1500,Life,PREM_WRITTEN,Premiums written,NET,Net of reinsurance,Net,0,1,6
+R1510,Life,PREM_EARNED,Premiums earned,GROSS,Gross,All gross business,1,2,4
+R1520,Life,PREM_EARNED,Premiums earned,RI_SHARE,Reinsurers' share (ceded),Ceded to reinsurers,0,2,5
+R1600,Life,PREM_EARNED,Premiums earned,NET,Net of reinsurance,Net,0,2,6
+R1610,Life,CLAIMS_INCURRED,Claims incurred,GROSS,Gross,All gross business,1,3,4
+R1620,Life,CLAIMS_INCURRED,Claims incurred,RI_SHARE,Reinsurers' share (ceded),Ceded to reinsurers,0,3,5
+R1700,Life,CLAIMS_INCURRED,Claims incurred,NET,Net of reinsurance,Net,0,3,6
+R1710,Life,CHG_OTHER_TP,Changes in other technical provisions,GROSS,Gross,All gross business,1,4,4
+R1720,Life,CHG_OTHER_TP,Changes in other technical provisions,RI_SHARE,Reinsurers' share (ceded),Ceded to reinsurers,0,4,5
+R1800,Life,CHG_OTHER_TP,Changes in other technical provisions,NET,Net of reinsurance,Net,0,4,6
+R1900,Life,EXPENSES,Expenses incurred,TOTAL,Total,Total,0,5,7
+R2500,Life,OTHER_EXPENSES,Other expenses,TOTAL,Total,Total,0,6,7
+R2600,Life,TOTAL_EXPENSES,Total expenses,TOTAL,Total,Total,0,7,7

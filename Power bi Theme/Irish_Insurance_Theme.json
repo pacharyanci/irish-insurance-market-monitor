@@ -1,0 +1,57 @@
+{
+  "name": "Irish Insurance Monitor",
+  "dataColors": ["#169B62", "#2A6FD1", "#E8772E", "#8A4FC4", "#C99A1A", "#0B5D3B", "#5A8FDB", "#7D8B82"],
+  "background": "#FFFFFF",
+  "foreground": "#13261B",
+  "tableAccent": "#169B62",
+  "good": "#12804F",
+  "neutral": "#C99A1A",
+  "bad": "#C2410C",
+  "maximum": "#0B5D3B",
+  "center": "#4DB585",
+  "minimum": "#EAF6EF",
+  "textClasses": {
+    "callout": { "fontSize": 26, "fontFace": "Segoe UI Semibold", "color": "#13261B" },
+    "title":   { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#13261B" },
+    "header":  { "fontSize": 11, "fontFace": "Segoe UI Semibold", "color": "#13261B" },
+    "label":   { "fontSize": 10, "fontFace": "Segoe UI", "color": "#4A5A50" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#DFE7E0" } }, "radius": 10 }],
+        "dropShadow": [{ "show": false }],
+        "padding": [{ "top": 10, "bottom": 8, "left": 14, "right": 14 }],
+        "title": [{ "show": true, "fontColor": { "solid": { "color": "#13261B" } }, "fontSize": 12, "fontFamily": "Segoe UI Semibold", "alignment": "left" }],
+        "subTitle": [{ "fontColor": { "solid": { "color": "#7D8B82" } }, "fontSize": 9 }],
+        "valueAxis": [{ "gridlineColor": { "solid": { "color": "#E6ECE7" } }, "labelColor": { "solid": { "color": "#7D8B82" } } }],
+        "categoryAxis": [{ "labelColor": { "solid": { "color": "#4A5A50" } }, "gridlineShow": false }],
+        "legend": [{ "position": "TopRight", "labelColor": { "solid": { "color": "#4A5A50" } }, "fontSize": 9 }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#F3F6F2" } }, "transparency": 0 }],
+        "outspace": [{ "color": { "solid": { "color": "#F3F6F2" } } }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "border": [{ "show": true, "color": { "solid": { "color": "#DFE7E0" } }, "radius": 8 }],
+        "padding": [{ "top": 2, "bottom": 2, "left": 8, "right": 8 }]
+      }
+    },
+    "textbox": {
+      "*": {
+        "background": [{ "show": false }],
+        "border": [{ "show": false }]
+      }
+    },
+    "shape": {
+      "*": {
+        "border": [{ "show": false }]
+      }
+    }
+  }
+}

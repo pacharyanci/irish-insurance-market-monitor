@@ -1,0 +1,9 @@
+# Install everything with:  pip install -r requirements.txt
+pandas          # tables (DataFrames)
+requests        # downloading web pages and files
+beautifulsoup4  # reading links out of web pages (scraper)
+openpyxl        # lets pandas open the 2017 Excel file
+ipykernel       # runs Jupyter notebooks in VS Code
+sqlalchemy      # connects Python to the database
+pymysql         # MySQL driver used by sqlalchemy
+papermill       # runs notebooks from the pipeline notebook
