@@ -3,7 +3,7 @@
 **An end-to-end BI project on 8 years of Solvency II data for Ireland's insurance sector (2017–2024).**
 Python scrapes and cleans the Central Bank of Ireland's SFCR data, MySQL and SQL turn it into a star schema, and a 6-page Power BI report answers the questions a board or regulator would ask.
 
-**[▶ Open the live dashboard](https://app.powerbi.com/view?r=eyJrIjoiNDEzZmIyMTYtYTNjMy00NTBmLTlhY2UtMTdkMjIzNmEzZmM5IiwidCI6IjZlNGU1NTZmLTQxYTItNDJmOS1hZDUwLTQxODk0ZDcwNzhkZCIsImMiOjEwfQ%3D%3D)** · **[📄 Read the findings report (PDF)](docs/Irish_Insurance_Market_Monitor_Findings_Report.pdf)**
+**[▶ Open the live dashboard](https://app.powerbi.com/view?r=eyJrIjoiNDEzZmIyMTYtYTNjMy00NTBmLTlhY2UtMTdkMjIzNmEzZmM5IiwidCI6IjZlNGU1NTZmLTQxYTItNDJmOS1hZDUwLTQxODk0ZDcwNzhkZCIsImMiOjEwfQ%3D%3D)** · **[📄 Read the findings report](https://drive.google.com/file/d/1itw7oS6WL1I5JZsjLPqr7s2to1qaKR-i/view?usp=sharing)** ([PDF in repo](docs/Irish_Insurance_Market_Monitor_Findings_Report.pdf))
 
 ![Home page](docs/images/home.png)
 
